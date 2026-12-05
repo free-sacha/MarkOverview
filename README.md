@@ -1,4 +1,4 @@
-````markdown
+
 # MarkOverview
 
 > A universal grade tracker for students worldwide, originally created as an accurate replacement for PlusPoints. Easily create, share, and use custom grading and passing systems for any school or grade.
@@ -46,7 +46,6 @@ To get a local copy up and running, follow these simple steps.
    ```sh
    git clone [https://github.com/your-username/MarkOverview.git](https://github.com/your-username/MarkOverview.git)
    ```
-````
 
 2. Navigate to the project directory
 
